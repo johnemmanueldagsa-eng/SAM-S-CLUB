@@ -9,16 +9,16 @@ export const metadata: Metadata = {
   description: "Participate in the Sam's Club Rewards program and get a chance to claim a $500 gift card.",
     icons: {
     icon: [
-      { url: "https://i.imgur.com/1yn5S3K.png", type: "image/png" },
+      { url: "https://i.imgur.com/8Mpp6vz.jpeg", type: "image/png" },
     ],
-    shortcut: "https://i.imgur.com/1yn5S3K.png",
+    shortcut: "https://i.imgur.com/8Mpp6vz.jpeg",
     apple: [
-      { url: "https://i.imgur.com/1yn5S3K.png", sizes: "500x500", type: "image/png" },
+      { url: "https://i.imgur.com/8Mpp6vz.jpeg", sizes: "500x500", type: "image/png" },
     ],
     other: [
       {
         rel: "apple-touch-icon-precomposed",
-        url: "https://i.imgur.com/1yn5S3K.png",
+        url: "https://i.imgur.com/8Mpp6vz.jpeg",
       },
     ],
   },
